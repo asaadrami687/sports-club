@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kick OFF - Login</title>
+  <link rel="icon" type="images/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">&#9917; <span>Kick OFF</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html" class="active">Login</a>
+      <a href="register.html">Register</a>
+      <a href="forgot.html">Forgot Password</a>
+      <a href="change-password.html">Change Password</a>
+      <a href="profile.html">Edit Profile</a>
+    </nav>
+  </header>
+  <main>
+    <h1 class="page-title">Member Login</h1>
+    <img src="images/photo3.jpg"alt="Players on the Field"class="page-image"/>
+    <div class="two-col">
+      <div class="col card form-wrapper" style="max-width:100%;">
+        <h2>Sign In to Your Account</h2>
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="loginEmail">Email Address</label>
+            <input
+              type="email"
+              id="loginEmail"
+              name="email"
+              placeholder="asaad@gmail.com" required
+            />
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <input
+              type="password" 
+              id="loginPassword" 
+              name="password"
+              placeholder="Enter your password" required
+            />
+          </div>
+          <div class="form-group checkbox-row">
+            <input type="checkbox" id="rememberMe" name="remember" />
+            <label for="rememberMe">Remember me on this device</label>
+          </div>
+          <input type="submit" value="Login" class="btn" />
+        </form>
+        <p class="form-note">
+          Forgot your password? <a href="forgot.html" class="text-link">Reset it here</a>
+        </p>
+        <p class="form-note">
+          Don't have an account? <a href="register.html" class="text-link">Register now</a>
+        </p>
+      </div>
+      <div class="col card">
+        <h2>Member Benefits</h2>
+        <img
+          src="images\photo5.jpg"
+          alt="Club Benefits"
+          class="small-img"
+        />
+        <ul class="info-list">
+          <li>Book training sessions online</li>
+          <li>View match schedules and results</li>
+          <li>Download your membership card</li>
+          <li>Receive club news and announcements</li>
+          <li>Track your attendance history</li>
+        </ul>
+        <h2 style="margin-top: 20px;">Office Support Hours</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Hours</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monday – Friday</td>
+              <td>9:00 AM – 6:00 PM</td>
+            </tr>
+            <tr>
+              <td>Saturday</td>
+              <td>10:00 AM – 4:00 PM</td>
+            </tr>
+            <tr>
+              <td>Sunday</td>
+              <td>12:00 AM – 4:00 PM</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Kick OFF Sports Club &mdash; All Rights Reserved</p>
+    <p>Address: AAST Eltafreaa road, Port Fouad | Phone: +201024445417 | Email: Kick OFF@gmail.com</p>
+  </footer>
+</body>
+</html>

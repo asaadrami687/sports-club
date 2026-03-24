@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KickOFF - Forgot Password</title>
+  <link rel="icon" type="images/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">&#9917; <span>KickOFF</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="forgot.html" class="active">Forgot Password</a>
+      <a href="change-password.html">Change Password</a>
+      <a href="profile.html">Edit Profile</a>
+    </nav>
+  </header>
+  <main>
+    <h1 class="page-title">Forgot Your Password?</h1>
+    <img
+      src="images/forgotpassword.jpg"
+      alt="Football Ground"
+      class="page-image"
+    />
+    <div class="two-col">
+      <div class="col card">
+        <h2>Reset Your Password</h2>
+        <p>
+          Enter the email address linked to your KickOFF account.
+          We will send you a password reset link within a few minutes.
+        </p>
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="forgotEmail">Your Registered Email</label>
+            <input
+              type="email"
+              id="forgotEmail"
+              name="email"
+              placeholder="asaad@gmail.com"
+              required
+            />
+          </div>
+          <input type="submit" value="Send Reset Link" class="btn" />
+          <a href="login.html" class="btn-outline">Back to Login</a>
+        </form>
+        <p class="form-note">
+          Don't have an account yet?
+          <a href="register.html" class="text-link">Register here</a>
+        </p>
+      </div>
+      <div class="col card">
+        <h2>How It Works</h2>
+        <img
+          src="images/photo8.png"
+          alt="Email Verification"
+          class="small-img"
+        />
+        <ol class="info-list">
+          <li>Enter your registered email address above</li>
+          <li>Click the "Send Reset Link" button</li>
+          <li>Check your email inbox (and spam folder)</li>
+          <li>Click the secure link inside the email</li>
+          <li>Enter and confirm your new password</li>
+          <li>Log in with your new credentials</li>
+        </ol>
+        <h2 style="margin-top: 20px;">Common Problems</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Problem</th>
+              <th>What to Do</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Email not arriving</td>
+              <td>Check your spam or junk folder</td>
+            </tr>
+            <tr>
+              <td>Link has expired</td>
+              <td>Request a new reset link</td>
+            </tr>
+            <tr>
+              <td>Email address not found</td>
+              <td>You may not be registered yet</td>
+            </tr>
+            <tr>
+              <td>Account locked</td>
+              <td>Contact the club office directly</td>
+            </tr>
+            <tr>
+              <td>Still can't log in</td>
+              <td>Email us at support'sKickOFF@gmail.com</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Kick OFF Sports Club &mdash; All Rights Reserved</p>
+    <p>Address: AAST Eltafreaa road, Port Fouad | Phone: +201024445417 | Email: Kick OFF@gmail.com</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KickOFF - Edit Profile</title>
+  <link rel="icon" type="images/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">&#9917; <span>KickOFF</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="forgot.html">Forgot Password</a>
+      <a href="change-password.html">Change Password</a>
+      <a href="profile.html" class="active">Edit Profile</a>
+    </nav>
+  </header>
+  <main>
+    <h1 class="page-title">Edit Your Profile</h1>
+    <img
+      src="images/photo10.jpg"
+      alt="Player Profile"
+      class="page-image"
+    />
+    <div class="two-col">
+      <div class="col card">
+        <h2>Update Your Information</h2>
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="profileFirst">First Name</label>
+            <input
+              type="text"
+              id="profileFirst"
+              name="first_name"
+              value="Asaad"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="profileLast">Last Name</label>
+            <input
+              type="text"
+              id="profileLast"
+              name="last_name"
+              value="Rami"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="profileEmail">Email Address</label>
+            <input
+              type="email"
+              id="profileEmail"
+              name="email"
+              value="KickOFF@gmail.com"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="profilePhone">Phone Number</label>
+            <input
+              type="tel"
+              id="profilePhone"
+              name="phone"
+              value="+201024445417"
+            />
+          </div>
+          <div class="form-group">
+            <label for="profileDob">Date of Birth</label>
+            <input
+              type="date"
+              id="profileDob"
+              name="dob"
+              value="2004/11/10"
+            />
+          </div>
+          <div class="form-group">
+            <label for="profileCity">City</label>
+            <input
+              type="text"
+              id="profileCity"
+              name="city"
+              value="Damietta"
+              placeholder="Your city"
+            />
+          </div>
+          <div class="form-group">
+            <label for="profilePosition">Playing Position</label>
+            <select id="profilePosition" name="position">
+              <option value="goalkeeper">Goalkeeper</option>
+              <option value="defender">Defender</option>
+              <option value="midfielder" selected>Midfielder</option>
+              <option value="forward">Forward / Striker</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="profileMembership">Membership Type</label>
+            <select id="profileMembership" name="membership">
+              <option value="junior">Junior (200EGP/month)</option>
+              <option value="youth">Youth (300EGP/month)</option>
+              <option value="senior" selected>Senior (400EGP/month)</option>
+              <option value="veteran">Veteran (350EGP/month)</option>
+              <option value="family">Family (700EGP/month)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="profileBio">Short Bio (optional)</label>
+            <textarea id="profileBio" name="bio" rows="3" placeholder="Tell us something about yourself..."></textarea>
+          </div>
+          <input type="submit" value="Save Changes" class="btn" />
+          <a href="change-password.html" class="btn-outline">Change Password</a>
+        </form>
+      </div>
+      <div class="col card">
+        <h2>Your Account Summary</h2>
+        <img
+          src="images/photo11.png"
+          alt="Account Summary"
+          class="small-img"
+        />
+        <ul class="info-list">
+          <li>Keep your email up to date for club notifications</li>
+          <li>Update your position if you switch roles</li>
+          <li>Add your phone number for emergency contact</li>
+          <li>Your membership is managed through this page</li>
+          <li>Profile changes take effect immediately</li>
+        </ul>
+        <h2 style="margin-top: 20px;">Current Account Details</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Field</th>
+              <th>Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Member ID</td>
+              <td>00482</td>
+            </tr>
+            <tr>
+              <td>Member Since</td>
+              <td>March 2026</td>
+            </tr>
+            <tr>
+              <td>Current Plan</td>
+              <td>Senior</td>
+            </tr>
+            <tr>
+              <td>Renewal Date</td>
+              <td>March 2026</td>
+            </tr>
+            <tr>
+              <td>Sessions Attended</td>
+              <td>112</td>
+            </tr>
+            <tr>
+              <td>Goals Scored</td>
+              <td>23</td>
+            </tr>
+            <tr>
+              <td>Assists</td>
+              <td>31</td>
+            </tr>
+            <tr>
+              <td>Account Status</td>
+              <td>Active</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Kick OFF Sports Club &mdash; All Rights Reserved</p>
+    <p>Address: AAST Eltafreaa road, Port Fouad | Phone: +201024445417 | Email: Kick OFF@gmail.com</p>
+  </footer>
+</body>
+</html>

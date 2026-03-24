@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kick OFF - Register</title>
+  <link rel="icon" type="images/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">&#9917; <span>Kick OFF</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="register.html" class="active">Register</a>
+      <a href="forgot.html">Forgot Password</a>
+      <a href="change-password.html">Change Password</a>
+      <a href="profile.html">Edit Profile</a>
+    </nav>
+  </header>
+  <main>
+    <h1 class="page-title">Create a New Account</h1>
+    <img src="images/photo6.jpg" alt="Football Team" class="page-image"/>
+    <div class="two-col">
+      <div class="col card">
+        <h2>Fill in Your Details</h2>
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="regFirstName">First Name</label>
+            <input
+              type="text"
+              id="regFirstName"
+              name="first_name"
+              placeholder="asaad"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="regLastName">Last Name</label>
+            <input
+              type="text"
+              id="regLastName"
+              name="last_name"
+              placeholder="rami"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="regEmail">Email Address</label>
+            <input
+              type="email"
+              id="regEmail"
+              name="email"
+              placeholder="asaad@gmail.com"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="regPhone">Phone Number</label>
+            <input
+              type="tel"
+              id="regPhone"
+              name="phone"
+              placeholder="+201024445417"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="regDob">Date of Birth</label>
+            <input
+              type="date"
+              id="regDob"
+              name="dob"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="regPosition">Playing Position</label>
+            <select id="regPosition" name="position">
+              <option value=""> Select your position </option>
+              <option value="goalkeeper">Goalkeeper</option>
+              <option value="defender">Defender</option>
+              <option value="midfielder">Midfielder</option>
+              <option value="forward">Forward / Striker</option>
+              <option value="unsure">Not Sure Yet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="regMembership">Membership Type</label>
+            <select id="regMembership" name="membership">
+              <option value=""> Choose a Memmbership Type </option>
+              <option value="junior">Junior (200EGP/month)</option>
+              <option value="youth">Youth (300EGP/month)</option>
+              <option value="senior">Senior (400EGP/month)</option>
+              <option value="veteran">Veteran (350EGP/month)</option>
+              <option value="family">Family (700EGP/month)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="regPassword">Password</label>
+            <input
+              type="password"
+              id="regPassword"
+              name="password"
+              placeholder="At least 8 characters"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="regConfirm">Confirm Password</label>
+            <input
+              type="password"
+              id="regConfirm"
+              name="confirm_password"
+              placeholder="Repeat your password"
+              required
+            />
+          </div>
+          <div class="form-group checkbox-row">
+            <input type="checkbox" id="agreeTerms" name="agree" required />
+            <label for="agreeTerms">I agree to the club's rule</label>
+          </div>
+          <input type="submit" value="Create Account" class="btn" />
+          <a href="login.html" class="btn-outline">Already a member?</a>
+        </form>
+      </div>
+      <div class="col card">
+        <h2>Registration Rules</h2>
+        <img src="images/photo7.jpg" alt="Club Rules" class="small-img" />
+        <ol class="info-list">
+          <li>You must be at least 8 years old to register</li>
+          <li>Each person may only register one account</li>
+          <li>Use a real email address — it is used for recovery</li>
+          <li>Passwords must be at least 8 characters long</li>
+          <li>Junior players (under 18) need a parent's signature</li>
+          <li>You must attend at least one trial before joining</li>
+          <li>Membership fees are paid monthly or annually</li>
+        </ol>
+        <h2 style="margin-top: 20px;">Plan Comparison</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Plan</th>
+              <th>Age</th>
+              <th>Monthly</th>
+              <th>Sessions/Week</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Junior</td>
+              <td>8–12</td>
+              <td>200EGP</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>Youth</td>
+              <td>13–17</td>
+              <td>300EGP</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Senior</td>
+              <td>18–35</td>
+              <td>400EGP</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Veteran</td>
+              <td>36+</td>
+              <td>350EGP</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>Family</td>
+              <td>All</td>
+              <td>700EGP</td>
+              <td>3 </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+  <footer>
+     <p>&copy; 2026 Kick OFF Sports Club &mdash; All Rights Reserved</p>
+    <p>Address: AAST Eltafreaa road, Port Fouad | Phone: +201024445417 | Email: Kick OFF@gmail.com</p>
+  </footer>
+</body>
+</html>
